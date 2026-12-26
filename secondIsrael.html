@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lean ישראל השנייה</title>
+<meta name="description" content="בדקנו את התאוריה ב־Lean. היא נכונה.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c2410c'/%3E%3Ccircle cx='16' cy='16' r='10.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23c2410c'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://nitzav.com/secondIsrael/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nitzav.com/secondIsrael/">
+<meta property="og:title" content="Lean ישראל השנייה"><meta property="og:description" content="בדקנו את התאוריה ב־Lean. היא נכונה.">
+<meta property="og:image" content="https://nitzav.com/secondIsrael/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1d18);--ink:light-dark(#14261f,#eef6f0);--soft:light-dark(#4a5f55,#b4c8bd);--blue:light-dark(#b8400a,#ff9d5c);--fill:#c2410c;--rule:light-dark(#d3e2d7,#2b453a);--sky:light-dark(#e6f2e5,#17302a);--deep:#123f33;--ok:light-dark(#08734f,#6fdcb2);
+--line:light-dark(#1f6b4f,#8fd0b0);--h1:light-dark(#cfe6d0,#1f4237);--h2:light-dark(#b5d8bb,#1a382f);--h3:light-dark(#dcedd9,#152e27);--water:light-dark(#fff,#3b6b59);--tree:light-dark(#1f6b4f,#3f8468);--stone:light-dark(#fff,#e3eedf);--wood:light-dark(#f6c79c,#dc9d68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:62ch}a{color:var(--blue)}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,3vw)}
+.band{padding-block:clamp(36px,5vw,68px)}
+button,.btn{font:600 16px Rubik,Arial,sans-serif;min-height:46px;padding:0 20px;border-radius:9px;border:1px solid var(--fill);background:var(--fill);color:#fff;cursor:pointer}
+button.q{background:none;color:var(--blue);border-color:var(--rule)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+pre{direction:ltr;text-align:left;margin:0;overflow-x:auto;font:15px/1.65 ui-monospace,Consolas,monospace;background:var(--deep);color:#eef6f0;padding:20px;border-radius:10px}
+bdi,.n{font-variant-numeric:tabular-nums}
+.k{color:#ffb27d}.t{color:#ffd98a}.s{color:#8fe3c0}.err{color:#ffb4a8}pre bdi{unicode-bidi:isolate}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}main{scroll-margin-top:240px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header .w{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;margin-inline-end:auto}
+.logo svg{width:34px;fill:none;stroke:var(--blue);stroke-width:3.4;stroke-linecap:round}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{color:var(--soft);text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
+nav a:hover{color:var(--blue)}nav a[aria-current]{color:var(--blue);border-color:var(--blue)}
+@media(max-width:600px){nav{gap:0 14px}nav a{font-size:15px}}
+</style>
+<header><div class="w"><a class="logo" href="#overview"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C32 12 8 18 20 26S20 34 20 38"/><path d="M5 12v18M35 12v18" stroke-dasharray="1 6"/></svg>Lean ישראל השנייה</a>
+<nav aria-label="ראשי"><a href="#overview">סקירה</a><a href="#proof">ההוכחה</a><a href="#findings">ממצאים</a><a href="#method">שיטת הבדיקה</a><a href="#about">אודות</a></nav></div></header>
+
+<main id="overview" data-view>
+<style>
+.hero{background:var(--sky);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:40px;min-height:560px}
+.say{padding-block:48px;align-self:center;position:relative;z-index:1}
+.run{font-size:15px;font-weight:500;color:var(--soft);display:flex;gap:9px;align-items:center;margin-bottom:14px}.run::before{content:"";width:10px;height:10px;border-radius:9px;background:var(--ok)}
+h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.02em}
+.say>p{font-size:18px;color:var(--soft);margin:18px 0 22px;max-width:44ch}
+.art{position:absolute;inset-inline-end:0;bottom:0;width:52%;height:100%;-webkit-mask:linear-gradient(to left,transparent 1%,#000 11%);mask:linear-gradient(to left,transparent 1%,#000 11%)}
+.art .l{fill:none;stroke:var(--line);stroke-width:1.2;stroke-linecap:round}
+.sg path{fill:light-dark(#fff,#e4ebff);stroke:var(--line);stroke-width:2.5;stroke-linejoin:round}.sg .sh{fill:var(--line);opacity:.35;stroke:none}.sg text{font:700 32px Rubik,Arial;text-anchor:middle;fill:#152f86}
+form{display:flex;gap:8px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:7px}
+form input{flex:1;border:0;background:none;color:inherit;font:17px Rubik,Arial;padding:0 12px;min-height:46px;border-radius:8px}
+input::placeholder{color:var(--soft);opacity:1}
+.eg{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;margin-top:8px;font-size:15px;color:var(--soft)}.eg button{border:0;background:none;color:var(--blue);padding:0;min-height:44px;font-size:15px}
+#out{margin-top:10px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+#out b{display:block;font-size:19px;line-height:1.35;overflow-wrap:anywhere}#out .v{color:var(--ok);font-weight:600;margin:4px 0 8px}#out p{margin:0 0 12px;font-size:16px}#out pre{font-size:14px;padding:13px 15px;margin-bottom:12px}
+@media(max-width:860px){.hero .w{display:block;min-height:0}.say{padding-block:32px 20px}.art{-webkit-mask:none;mask:none;position:static;width:100%;height:auto;aspect-ratio:9/6;display:block}}
+</style>
+<section class="hero"><div class="w"><div class="say">
+<div class="run">Lean 4.15: כל ההוכחות עברו. 0 שגיאות, 0 אזהרות.</div>
+<h1>בדקנו את התאוריה ב־Lean. היא נכונה.</h1>
+<p>תאוריית ישראל השנייה הוגדרה בשפה פורמלית והוכחה במלואה. הזינו אירוע כלשהו וקבלו הוכחה שהוא מתאים.</p>
+<form id="f"><input id="ev" aria-label="אירוע לבדיקה" placeholder="מה קרה?" maxlength="120" autocomplete="off"><button>בדיקה</button></form>
+<div class="eg">לדוגמה <span id="eg" style="display:contents"></span></div>
+<div id="out" aria-live="polite"><b id="o1">הליכוד ניצח בבחירות</b><div class="v" id="o2">תואם לתאוריה</div><p id="o3">האירוע צפוי לפי התאוריה. התחזית הופקה לאחר האירוע, מטעמי דיוק.</p><pre id="code" tabindex="0" class="raw"></pre><button class="q" id="neg" type="button">בדיקת האירוע ההפוך</button></div>
+</div></div>
+<svg class="art" viewBox="0 0 900 700" preserveAspectRatio="xMidYMax slice" role="img" aria-label="קיר אסם שבו נעוצים חיצים, וסביב כל חץ צוירה מטרה. מטרה אחת עדיין בצביעה."><path d="M224 120Q260.7 116 297.4 120" class="l" opacity=".45"/><path d="M192.1 125Q242.4 121 292.7 125" class="l" opacity=".45"/><path d="M187.1 130Q249.3 126 311.5 130" class="l" opacity=".45"/><path d="M169.5 135Q252.1 131 334.7 135" class="l" opacity=".45"/><path d="M173.2 140Q249 136 324.9 140" class="l" opacity=".45"/><path d="M137.9 145Q244 141 350 145" class="l" opacity=".45"/><path d="M127.1 150Q238.6 146 350.1 150" class="l" opacity=".45"/><path d="M149.6 155Q254.1 151 358.6 155" class="l" opacity=".45"/><path d="M169.1 160Q260.7 156 352.4 160" class="l" opacity=".45"/><path d="M600.8 75Q629.5 71 658.3 75" class="l" opacity=".45"/><path d="M611.4 79Q646.2 75 681 79" class="l" opacity=".45"/><path d="M579.1 83Q633.3 79 687.5 83" class="l" opacity=".45"/><path d="M586 87Q642.5 83 698.9 87" class="l" opacity=".45"/><path d="M580.1 91Q642.3 87 704.5 91" class="l" opacity=".45"/><path d="M559.9 95Q640.7 91 721.5 95" class="l" opacity=".45"/><path d="M554.4 99Q640 95 725.5 99" class="l" opacity=".45"/><path d="M565.1 103Q642.9 99 720.6 103" class="l" opacity=".45"/><path d="M573.8 107Q636.8 103 699.7 107" class="l" opacity=".45"/><path d="M664.1 230Q687.7 226 711.3 230" class="l" opacity=".45"/><path d="M660.2 232.8Q686.2 228.8 712.3 232.8" class="l" opacity=".45"/><path d="M647.2 235.5Q688.9 231.5 730.6 235.5" class="l" opacity=".45"/><path d="M654.5 238.2Q691.7 234.2 729 238.2" class="l" opacity=".45"/><path d="M637.4 241Q689.9 237 742.4 241" class="l" opacity=".45"/><path d="M626.7 243.8Q685.8 239.8 744.8 243.8" class="l" opacity=".45"/><path d="M621.3 246.5Q688.7 242.5 756.1 246.5" class="l" opacity=".45"/><path d="M637.1 249.2Q692.3 245.2 747.5 249.2" class="l" opacity=".45"/><path d="M634.7 252Q689.7 248 744.7 252" class="l" opacity=".45"/><path d="M0 381.2L15 382.9L30 382.2L45 379.2L60 374.4L75 368.4L90 362.1L105 356.5L120 352.1L135 349.2L150 347.8L165 347.6L180 347.9L195 347.9L210 347.1L225 344.9L240 341.3L255 336.4L270 330.8L285 325.3L300 320.7L315 317.9L330 317.3L345 319.1L360 323.2L375 328.9L390 335.4L405 341.9L420 347.6L435 351.8L450 354.4L465 355.5L480 355.5L495 355.1L510 355.1L525 356L540 358.3L555 361.9L570 366.7L585 371.9L600 376.7L615 380.4L630 382.1L645 381.6L660 378.7L675 373.7L690 367.3L705 360.3L720 353.7L735 348.2L750 344.2L765 342L780 341.3L795 341.5L810 342.1L825 342.2L840 341.2L855 338.9L870 335.4L885 330.9L900 326.2L900 700L0 700Z" fill="var(--h1)"/><path d="M0 381.2L15 382.9L30 382.2L45 379.2L60 374.4L75 368.4L90 362.1L105 356.5L120 352.1L135 349.2L150 347.8L165 347.6L180 347.9L195 347.9L210 347.1L225 344.9L240 341.3L255 336.4L270 330.8L285 325.3L300 320.7L315 317.9L330 317.3L345 319.1L360 323.2L375 328.9L390 335.4L405 341.9L420 347.6L435 351.8L450 354.4L465 355.5L480 355.5L495 355.1L510 355.1L525 356L540 358.3L555 361.9L570 366.7L585 371.9L600 376.7L615 380.4L630 382.1L645 381.6L660 378.7L675 373.7L690 367.3L705 360.3L720 353.7L735 348.2L750 344.2L765 342L780 341.3L795 341.5L810 342.1L825 342.2L840 341.2L855 338.9L870 335.4L885 330.9L900 326.2" class="l" stroke-width="1.8"/><path d="M25.3 390.8Q77.8 375.3 130.3 358.1M140.3 356.7Q185.8 356.1 231.3 351.7M254.3 344.7Q316.8 325.8 379.3 338.8M412.3 352.9Q453.8 362.9 495.3 363.2M514.3 363.3Q552.3 369.3 590.3 381.8M633.3 390.3Q692.8 374.2 752.3 351.9M783.3 349.4Q803.8 350 824.3 350.3M860.3 345.9Q917.3 329.7 900 334.3M5.4 398.6Q30.4 398.7 55.4 392.5M96.4 376.1Q136.4 365.5 176.4 364.3M207.4 363.8Q253.4 353.4 299.4 337.4M308.4 335.4Q353.4 337.6 398.4 355.6M408.4 359.8Q442.9 369.9 477.4 372M522.4 372.2Q574.4 384.7 626.4 398.4M659.4 395.3Q715.4 372.2 771.4 358M789.4 357.8Q814.9 358.7 840.4 357.7M880.4 348.8Q909.9 339.8 900 342.7M38.5 405.9Q88 388 137.5 373.9M180.5 373Q210 372.2 239.5 366.5M272.5 354.9Q320 342.5 367.5 351M397.5 363.8Q449 379.4 500.5 380.1M530.5 381.7Q574.5 393.3 618.5 406.1M643.5 406.8Q700.5 387.5 757.5 368M800.5 366.8Q854 364.2 900 351.3M19.2 416.9Q81.2 399.7 143.2 382.2M183.2 381.8Q206.2 381.3 229.2 378M270.2 364.6Q334.7 351.5 399.2 373.4M442.2 387.2Q470.2 389.5 498.2 389M533.2 391Q551.7 394.9 570.2 400.6M608.2 412.8Q646.2 415.4 684.2 403.8M728.2 384.5Q778.2 375.2 828.2 376M848.2 374.1Q895.2 361.6 900 360.1M24.2 425.8Q61.7 416.7 99.2 401.5M133.2 392.5Q170.2 390.7 207.2 390.3M215.2 389.5Q264.2 376 313.2 361.1M355.2 364.7Q409.7 386.8 464.2 398.5M493.2 398.2Q537.2 400.7 581.2 413.6M627.2 425Q643.7 424.7 660.2 421.6M682.2 413.7Q737.7 390.3 793.2 384.5M812.2 385.1Q862.2 380.4 900 369.2M9 434.9Q29.5 434.6 50 430.1M93 413.2Q124 403.5 155 400M165 399.9Q223 397.6 281 379M293 375Q313 370.5 333 369.8M342 370.9Q385.5 385.7 429 402.6M437 404.6Q500 407.4 563 416.7M588 425.2Q618.5 433.3 649 433.4M674 426.4Q696 416.8 718 406.9M737 399.9Q774 393.7 811 394.4M837 393.8Q856 391.1 875 386.3M893 380.7Q918 373.7 900 378.5M26.4 444.5Q51.9 439.1 77.4 429.3M102.4 419.3Q158.4 409.5 214.4 408.5M240.4 403Q284.4 387.4 328.4 379.1M356.4 383.9Q402.9 402.9 449.4 416.2M487.4 417.2Q509.4 416.9 531.4 418.7M540.4 420.2Q574.9 430.2 609.4 441.1M641.4 443.8Q677.9 434.4 714.4 418M748.4 406.5Q775.4 403.3 802.4 403.7M826.4 404Q847.9 402.1 869.4 397.4M893.4 390.1Q954.9 381.4 900 388.1M48.8 449.8Q102.3 429.1 155.8 419.3M190.8 419.7Q206.8 419 222.8 417M244.8 411.5Q260.8 405.9 276.8 399.9M309.8 390.3Q333.8 389.2 357.8 394.2M367.8 397.7Q428.8 421.9 489.8 426.9M507.8 426.7Q551.3 432.6 594.8 446.8M634.8 453.9Q692.8 437.7 750.8 415.7M785.8 413Q835.3 413.3 884.8 402.6M48.8 459.8Q103.8 438.6 158.8 429.3M199.8 429.5Q243.3 422 286.8 406.4M308.8 400.5Q357.3 404 405.8 424M414.8 427.5Q454.8 436.6 494.8 436.8M538.8 439.8Q574.3 449.9 609.8 461M644.8 463.3Q663.3 459.4 681.8 452.6M708.8 440.3Q731.8 431 754.8 425M775.8 423.1Q793.8 423.2 811.8 423.8M838.8 423.1Q858.3 420 877.8 414.8M889.8 411.1Q924.3 401.9 900 407.9M37.2 473.1Q78.7 458.8 120.2 444M164.2 439.6Q195.2 439.9 226.2 436.7M242.2 432.6Q257.7 427.4 273.2 421.6M316.2 409.8Q333.2 409.5 350.2 412.3M395.2 429.7Q423.7 440.7 452.2 446.6M496.2 447.1Q540.2 450.3 584.2 463.6M602.2 469.3Q666.7 468.7 731.2 441.5M771.2 433.5Q788.2 433.3 805.2 433.9M837.2 433.5Q864.7 428.8 892.2 420.6M5 484.6Q56.5 478.2 108 458M143 450.8Q195.5 450.4 248 441.3M268 434.1Q314.5 420.5 361 426M375 431.4Q432.5 453.7 490 457.8M522 458.2Q555.5 464.6 589 475.7M629 484.6Q675.5 476 722 455.5M731 452.1Q766.5 444.4 802 444.3M835 444.2Q868 438.4 900 428.7" class="l" opacity="0.3"/><path d="M0 566.7L15 567.1L30 567.5L45 567.7L60 567.9L75 568L90 568L105 567.9L120 567.8L135 567.6L150 567.3L165 566.9L180 566.5L195 566L210 565.4L225 564.8L240 564.1L255 563.4L270 562.7L285 561.9L300 561.1L315 560.3L330 559.5L345 558.7L360 558L375 557.2L390 556.5L405 555.8L420 555.1L435 554.5L450 553.9L465 553.5L480 553L495 552.7L510 552.4L525 552.2L540 552.1L555 552L570 552L585 552.1L600 552.3L615 552.6L630 552.9L645 553.3L660 553.8L675 554.4L690 554.9L705 555.6L720 556.3L735 557L750 557.8L765 558.5L780 559.3L795 560.1L810 560.9L825 561.7L840 562.5L855 563.2L870 564L885 564.6L900 565.3L900 700L0 700Z" fill="var(--h3)"/><path d="M0 566.7L15 567.1L30 567.5L45 567.7L60 567.9L75 568L90 568L105 567.9L120 567.8L135 567.6L150 567.3L165 566.9L180 566.5L195 566L210 565.4L225 564.8L240 564.1L255 563.4L270 562.7L285 561.9L300 561.1L315 560.3L330 559.5L345 558.7L360 558L375 557.2L390 556.5L405 555.8L420 555.1L435 554.5L450 553.9L465 553.5L480 553L495 552.7L510 552.4L525 552.2L540 552.1L555 552L570 552L585 552.1L600 552.3L615 552.6L630 552.9L645 553.3L660 553.8L675 554.4L690 554.9L705 555.6L720 556.3L735 557L750 557.8L765 558.5L780 559.3L795 560.1L810 560.9L825 561.7L840 562.5L855 563.2L870 564L885 564.6L900 565.3" class="l" stroke-width="1.8"/><path d="M7.8 575.1Q43.3 575.8 78.8 576.1M122.8 575.9Q187.8 574.3 252.8 571.6M268.8 570.9Q305.3 569 341.8 567M376.8 565.2Q405.3 563.9 433.8 562.7M458.8 561.8Q516.8 560.4 574.8 560.2M588.8 560.3Q627.8 561 666.8 562.2M709.8 563.9Q746.8 565.7 783.8 567.7M825.8 569.9Q871.8 572.2 900 573.4M11.7 583.5Q72.7 584.5 133.7 584.1M143.7 583.9Q163.7 583.4 183.7 582.8M199.7 582.3Q225.2 581.3 250.7 580.1M268.7 579.2Q317.7 576.7 366.7 574.1M387.7 573Q419.7 571.6 451.7 570.4M480.7 569.5Q533.7 568.6 586.7 568.6M626.7 569.3Q657.7 570.2 688.7 571.4M719.7 572.8Q756.2 574.6 792.7 576.5M821.7 578Q843.7 579.2 865.7 580.2M891.7 581.4Q921.7 582.6 900 581.7M39 592.7Q99.5 593 160 592.1M199 590.9Q222.5 590 246 588.9M291 586.7Q341 584 391 581.5M405 580.8Q440.5 579.4 476 578.2M486 578Q527 577.2 568 577.1M580 577.2Q619 577.8 658 578.8M675 579.4Q698 580.4 721 581.4M750 582.8Q772 584 794 585.2M839 587.5Q904 590.5 900 590.3M3.8 600.8Q53.8 601.7 103.8 601.9M125.8 601.6Q176.8 600.5 227.8 598.6M240.8 598Q272.8 596.5 304.8 594.8M335.8 593.1Q369.3 591.4 402.8 589.8M446.8 588Q495.8 586.6 544.8 585.9M559.8 585.9Q603.8 586.3 647.8 587.3M672.8 588.2Q694.3 589.1 715.8 590M725.8 590.5Q759.3 592.2 792.8 593.9M800.8 594.4Q854.8 597.2 900 599.2M4.6 609.9Q26.6 610.4 48.6 610.8M58.6 610.9Q85.6 611 112.6 610.9M135.6 610.6Q200.6 608.8 265.6 605.9M310.6 603.6Q352.1 601.4 393.6 599.3M411.6 598.5Q433.6 597.6 455.6 596.8M491.6 595.7Q517.1 595.3 542.6 595M565.6 595Q590.6 595.2 615.6 595.6M629.6 595.9Q672.1 597.2 714.6 599M746.6 600.6Q796.1 603.2 845.6 605.8M871.6 607Q921.6 609.1 900 608.3M35.6 619.9Q70.6 620.3 105.6 620.2M119.6 620.1Q147.6 619.6 175.6 618.9M203.6 618Q221.1 617.3 238.6 616.5M247.6 616.1Q263.1 615.3 278.6 614.6M304.6 613.2Q365.6 610 426.6 607.2M472.6 605.5Q507.6 604.7 542.6 604.4M578.6 604.4Q618.6 605 658.6 606.1M686.6 607.1Q727.1 608.9 767.6 611M779.6 611.6Q798.6 612.6 817.6 613.7M845.6 615.1Q898.6 617.5 900 617.6M5.6 628.8Q34.1 629.4 62.6 629.8M104.6 629.8Q163.6 628.8 222.6 626.8M260.6 625Q317.6 622.1 374.6 619.1M404.6 617.7Q436.1 616.3 467.6 615.3M486.6 614.7Q536.1 614 585.6 614M606.6 614.3Q641.1 615.1 675.6 616.3M695.6 617.1Q726.1 618.5 756.6 620M787.6 621.6Q807.6 622.7 827.6 623.7M852.6 625Q873.1 626 893.6 626.9M4.5 638.5Q56 639.5 107.5 639.6M136.5 639.2Q166 638.6 195.5 637.6M227.5 636.4Q262 634.8 296.5 633M306.5 632.5Q342 630.6 377.5 628.7M396.5 627.8Q431.5 626.3 466.5 625.1M511.5 624Q545.5 623.7 579.5 623.8M602.5 624Q638.5 624.8 674.5 626M688.5 626.6Q738 628.8 787.5 631.4M832.5 633.8Q885.5 636.3 900 636.9M12.3 648.8Q28.3 649.1 44.3 649.4M67.3 649.7Q107.8 649.6 148.3 649M160.3 648.7Q192.3 647.8 224.3 646.5M267.3 644.5Q286.8 643.5 306.3 642.5M318.3 641.9Q334.3 641 350.3 640.2M358.3 639.8Q391.8 638.1 425.3 636.6M455.3 635.5Q501.8 634.3 548.3 633.7M586.3 633.9Q610.8 634.2 635.3 634.8M649.3 635.2Q696.3 636.9 743.3 639.1M771.3 640.6Q790.8 641.6 810.3 642.7M850.3 644.7Q907.8 647.3 900 647M9 659Q33.5 659.5 58 659.9M75 660Q110 659.9 145 659.4M172 658.7Q193.5 658 215 657.2M255 655.4Q308.5 652.7 362 649.9M388 648.6Q411 647.5 434 646.5M455 645.8Q479 645.1 503 644.5M545 644Q606 644.4 667 646.1M677 646.4Q741.5 649.3 806 652.7M834 654.2Q888.5 656.8 900 657.3M42 670.2Q104.5 670.5 167 669.4M188 668.7Q214 667.8 240 666.6M267 665.3Q309.5 663.1 352 660.9M394 658.8Q419 657.7 444 656.7M455 656.3Q515.5 654.8 576 654.6M599 654.8Q630 655.5 661 656.4M673 656.8Q731.5 659.4 790 662.4M826 664.3Q868.5 666.4 900 667.8M12.5 680.3Q55.5 681.1 98.5 681.3M140.5 680.8Q184.5 679.6 228.5 677.9M236.5 677.6Q276.5 675.6 316.5 673.5M345.5 672Q371 670.7 396.5 669.4M420.5 668.4Q466.5 666.7 512.5 665.6M521.5 665.5Q577.5 665.4 633.5 666.3M667.5 667.4Q719 669.5 770.5 672.1M779.5 672.6Q798 673.6 816.5 674.6M846.5 676.1Q898.5 678.5 900 678.5M29.7 691.7Q53.2 692.1 76.7 692.3M100.7 692.2Q133.2 691.9 165.7 691.2M198.7 690.1Q249.7 688 300.7 685.4M333.7 683.6Q359.7 682.3 385.7 680.9M398.7 680.3Q428.2 679 457.7 678M496.7 676.9Q511.7 676.6 526.7 676.4M545.7 676.3Q594.2 676.5 642.7 677.6M670.7 678.5Q717.7 680.5 764.7 682.8M800.7 684.7Q859.2 687.7 900 689.5M11.9 702.6Q58.4 703.4 104.9 703.5M142.9 702.9Q171.9 702.2 200.9 701.3M234.9 699.9Q271.4 698.1 307.9 696.2M350.9 693.9Q404.9 691.3 458.9 689.2M483.9 688.4Q539.9 687.6 595.9 687.8M617.9 688.2Q635.9 688.6 653.9 689.1M665.9 689.5Q729.4 692.3 792.9 695.5M832.9 697.7Q888.9 700.3 900 700.8M8 714Q72 715 136 714.6M157 714.1Q191.5 713.1 226 711.7M253 710.5Q312 707.5 371 704.4M398 703.1Q448 701 498 699.6M529 699.1Q554.5 699 580 699.1M617 699.6Q670 701.2 723 703.4M736 704.1Q758.5 705.2 781 706.4M827 708.8Q874.5 711.2 900 712.3" class="l" opacity="0.45"/><g style="--line:#1f6b4f;--wood:light-dark(#f6c79c,#dc9d68)" transform="translate(35.5 102) scale(0.85)"><path d="M150 250H750V585H150Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M200 250V585M250 250V585M300 250V585M350 250V585M400 250V585M450 250V585M500 250V585M550 250V585M600 250V585M650 250V585M700 250V585" class="l" opacity=".55"/><path d="M157.3 259h27M198.3 259h45M255.3 259h54M316.3 259h49M383.3 259h63M472.3 259h40M530.3 259h50M591.3 259h52M650.3 259h51M709.3 259h35.7M160.8 268h35M203.8 268h26M254.8 268h60M322.8 268h46M381.8 268h42M442.8 268h43M496.8 268h38M554.8 268h26M605.8 268h49M666.8 268h25M710.8 268h34.2M157.7 277h25M197.7 277h35M245.7 277h42M310.7 277h18M340.7 277h51M411.7 277h55M472.7 277h19M517.7 277h56M586.7 277h34M632.7 277h29M676.7 277h27M726.7 277h18.3M156.4 286h66M236.4 286h61M317.4 286h68M396.4 286h52M465.4 286h49M533.4 286h25M570.4 286h54M642.4 286h31M688.4 286h56.6M164.7 295h19M192.7 295h54M252.7 295h52M319.7 295h61M406.7 295h26M440.7 295h50M507.7 295h54M576.7 295h45M643.7 295h61M721.7 295h23.3M156.5 304h25M201.5 304h63M284.5 304h40M339.5 304h52M409.5 304h39M472.5 304h49M530.5 304h59M607.5 304h42M661.5 304h53M720.5 304h24.5M160.4 313h65M247.4 313h30M297.4 313h56M375.4 313h44M434.4 313h62M507.4 313h46M578.4 313h60M660.4 313h30M707.4 313h37.6M161.5 322h55M235.5 322h43M294.5 322h57M375.5 322h64M447.5 322h49M509.5 322h58M593.5 322h36M655.5 322h19M693.5 322h51.5M154.2 331h67M239.2 331h68M321.2 331h29M358.2 331h70M453.2 331h18M488.2 331h34M541.2 331h61M625.2 331h37M672.2 331h47M733.2 331h11.8M158.5 340h20M192.5 340h50M251.5 340h65M340.5 340h45M393.5 340h40M441.5 340h60M521.5 340h19M551.5 340h50M612.5 340h62M682.5 340h43M161.6 349h56M232.6 349h31M285.6 349h31M329.6 349h39M382.6 349h22M412.6 349h62M496.6 349h60M573.6 349h47M642.6 349h53M702.6 349h28M161.1 358h63M247.1 358h35M299.1 358h57M369.1 358h43M435.1 358h43M489.1 358h48M551.1 358h57M624.1 358h63M700.1 358h34M161.9 367h60M227.9 367h57M302.9 367h38M359.9 367h66M438.9 367h68M520.9 367h30M558.9 367h58M627.9 367h55M702.9 367h42.1M160.5 376h34M214.5 376h51M276.5 376h26M312.5 376h63M395.5 376h41M451.5 376h66M535.5 376h33M577.5 376h63M652.5 376h63M730.5 376h14.5M155.2 385h38M214.2 385h24M249.2 385h20M276.2 385h69M370.2 385h19M401.2 385h61M469.2 385h49M540.2 385h70M635.2 385h46M697.2 385h47.8M153.7 394h62M226.7 394h24M263.7 394h43M319.7 394h49M388.7 394h42M441.7 394h32M486.7 394h70M571.7 394h47M641.7 394h55M714.7 394h30.3M162 403h39M222 403h55M286 403h31M325 403h20M351 403h69M426 403h48M490 403h42M556 403h36M604 403h43M658 403h70M154.1 412h19M179.1 412h42M231.1 412h60M314.1 412h21M359.1 412h42M415.1 412h26M449.1 412h47M522.1 412h37M565.1 412h20M608.1 412h21M651.1 412h26M684.1 412h35M728.1 412h16.9M154.7 421h49M229.7 421h26M269.7 421h61M342.7 421h60M422.7 421h42M480.7 421h58M552.7 421h34M612.7 421h58M683.7 421h33M723.7 421h21.3M154.5 430h45M224.5 430h62M309.5 430h58M389.5 430h21M427.5 430h53M499.5 430h52M563.5 430h63M649.5 430h45M702.5 430h42.5M162.4 439h64M234.4 439h34M279.4 439h24M313.4 439h21M346.4 439h45M398.4 439h21M445.4 439h23M490.4 439h48M560.4 439h41M610.4 439h38M655.4 439h26M704.4 439h20M161.3 448h43M224.3 448h19M265.3 448h35M308.3 448h34M358.3 448h23M396.3 448h20M434.3 448h21M469.3 448h38M517.3 448h34M569.3 448h69M647.3 448h61M723.3 448h21.7M163.8 457h50M236.8 457h31M283.8 457h39M344.8 457h68M430.8 457h55M506.8 457h24M540.8 457h59M619.8 457h51M693.8 457h51.2M161.8 466h52M219.8 466h36M266.8 466h30M313.8 466h42M377.8 466h38M424.8 466h44M485.8 466h26M535.8 466h22M564.8 466h37M627.8 466h52M695.8 466h44M156.5 475h35M207.5 475h65M294.5 475h50M350.5 475h51M410.5 475h27M453.5 475h64M533.5 475h68M617.5 475h54M679.5 475h46M739.5 475h5.5M164.8 484h65M247.8 484h70M325.8 484h55M387.8 484h26M420.8 484h51M492.8 484h54M560.8 484h68M641.8 484h62M727.8 484h17.2M157.1 493h69M252.1 493h41M311.1 493h37M368.1 493h56M440.1 493h52M514.1 493h28M548.1 493h27M589.1 493h61M663.1 493h54M727.1 493h17.9M162.7 502h64M251.7 502h21M281.7 502h52M347.7 502h63M419.7 502h31M464.7 502h22M512.7 502h54M588.7 502h59M655.7 502h22M689.7 502h55.3M159.2 511h45M210.2 511h55M282.2 511h49M346.2 511h32M390.2 511h56M467.2 511h33M519.2 511h46M582.2 511h52M646.2 511h69M736.2 511h8.8M163.4 520h34M216.4 520h30M252.4 520h65M340.4 520h67M425.4 520h50M496.4 520h22M536.4 520h57M615.4 520h68M707.4 520h37.6M152.6 529h47M205.6 529h30M250.6 529h62M338.6 529h18M379.6 529h25M419.6 529h50M485.6 529h67M575.6 529h59M658.6 529h53M726.6 529h18.4M159.6 538h70M251.6 538h44M320.6 538h58M402.6 538h37M459.6 538h37M506.6 538h50M576.6 538h55M641.6 538h53M705.6 538h34M152.1 547h45M221.1 547h20M258.1 547h44M320.1 547h36M362.1 547h23M393.1 547h18M429.1 547h35M484.1 547h35M536.1 547h58M615.1 547h67M698.1 547h42M163.2 556h48M228.2 556h27M274.2 556h27M307.2 556h29M350.2 556h41M401.2 556h55M471.2 556h44M529.2 556h50M594.2 556h65M678.2 556h62M158.1 565h67M246.1 565h31M298.1 565h43M360.1 565h23M391.1 565h26M429.1 565h27M469.1 565h64M539.1 565h24M577.1 565h27M625.1 565h67M701.1 565h43M162.1 574h18M188.1 574h45M258.1 574h21M302.1 574h31M356.1 574h45M418.1 574h21M465.1 574h24M512.1 574h61M592.1 574h60M661.1 574h34M709.1 574h29M163.3 583h63M233.3 583h68M313.3 583h61M400.3 583h23M441.3 583h25M486.3 583h36M544.3 583h49M611.3 583h25M661.3 583h48M718.3 583h26.7" class="l" opacity="0.22"/><path d="M130 250L175 190H725L770 250Z" fill="var(--wood)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M188.6 201h62M262.6 201h28M312.6 201h34M365.6 201h65M453.6 201h36M510.6 201h58M591.6 201h31M647.6 201h39M707.6 201h9.4M190.6 210h64M271.6 210h63M348.6 210h21M392.6 210h58M470.6 210h37M516.6 210h32M570.6 210h35M619.6 210h63M695.6 210h21.4M181.8 219h30M230.8 219h53M309.8 219h56M372.8 219h52M449.8 219h50M509.8 219h44M567.8 219h35M623.8 219h62M700.8 219h16.2M183 228h41M249 228h48M310 228h39M360 228h56M427 228h65M516 228h62M598 228h52M660 228h21M703 228h14M189.7 237h59M260.7 237h38M323.7 237h49M393.7 237h39M441.7 237h26M477.7 237h62M553.7 237h32M593.7 237h58M674.7 237h42.3M187.9 246h61M257.9 246h32M313.9 246h30M365.9 246h54M434.9 246h45M495.9 246h18M519.9 246h70M604.9 246h70M699.9 246h17.1" class="l" opacity="0.5"/><circle cx="285" cy="345" r="62" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="285" cy="345" r="47.1" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><circle cx="285" cy="345" r="32.2" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="285" cy="345" r="17.4" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><g transform="translate(285 345) rotate(-18) scale(0.85)"><path d="M0 0H112" stroke="#14261f" stroke-width="5" stroke-linecap="round"/><path d="M84 0L98 -15H126L112 0L126 15H98Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><circle r="4.5" fill="#14261f"/></g><circle cx="520" cy="320" r="50" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="520" cy="320" r="38" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><circle cx="520" cy="320" r="26" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="520" cy="320" r="14" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><g transform="translate(520 320) rotate(-18) scale(0.85)"><path d="M0 0H112" stroke="#14261f" stroke-width="5" stroke-linecap="round"/><path d="M84 0L98 -15H126L112 0L126 15H98Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><circle r="4.5" fill="#14261f"/></g><circle cx="400" cy="490" r="56" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="400" cy="490" r="42.6" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><circle cx="400" cy="490" r="29.1" fill="var(--fill)" stroke="var(--line)" stroke-width="2"/><circle cx="400" cy="490" r="15.7" fill="var(--stone)" stroke="var(--line)" stroke-width="2"/><g transform="translate(400 490) rotate(-18) scale(0.85)"><path d="M0 0H112" stroke="#14261f" stroke-width="5" stroke-linecap="round"/><path d="M84 0L98 -15H126L112 0L126 15H98Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><circle r="4.5" fill="#14261f"/></g><circle cx="610" cy="470" r="66" fill="none" stroke="var(--fill)" stroke-width="16" stroke-dasharray="292 200" transform="rotate(75 610 470)" stroke-linecap="round"/><g transform="translate(610 470) rotate(-18) scale(0.85)"><path d="M0 0H112" stroke="#14261f" stroke-width="5" stroke-linecap="round"/><path d="M84 0L98 -15H126L112 0L126 15H98Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><circle r="4.5" fill="#14261f"/></g><g transform="translate(633 533) rotate(28)"><path d="M-9 0Q0 -22 9 0V20H-9Z" fill="var(--fill)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M-11 20H11V38H-11Z" fill="var(--wood)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M-6 38H6L4 112H-4Z" fill="var(--stone)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/></g><ellipse cx="500" cy="655" rx="62" ry="8" fill="var(--line)" opacity=".28"/><path d="M450 585L459 650Q500 662 541 650L550 585Z" fill="var(--wood)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M520 590L516 654Q532 653 541 650L550 585Z" fill="var(--line)" opacity=".3"/><ellipse cx="500" cy="585" rx="50" ry="13" fill="var(--fill)" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><path d="M452 582C455 505 545 505 548 582" fill="none" stroke="var(--line)" stroke-linecap="round" stroke-width="3"/><path d="M466 594q2 26 7 26t7 -23" fill="var(--fill)"/></g></svg>
+</section>
+
+<style>
+.stats{border-bottom:1px solid var(--rule)}.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:28px}
+.stats .w>div{padding-inline:20px;border-inline-start:1px solid var(--rule)}.stats .w>div:first-child{border:0;padding-inline-start:0}
+.stats strong{display:block;font-size:clamp(28px,3.6vw,42px);line-height:1.15}.stats span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.stats .w{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 0}.stats .w>div:nth-child(3){border:0;padding-inline-start:0}}
+</style>
+<section class="stats"><div class="w"><div><strong class="n" data-c>92,337</strong><span>אירועים שנבדקו</span></div><div><strong class="n" data-c>92,337</strong><span>אירועים תואמים</span></div><div><strong>0</strong><span>דוגמאות נגד</span></div><div><strong>0</strong><span>הנחות שההוכחה נזקקה להן</span></div></div></section>
+
+<style>
+.proof{background:var(--deep);color:#fff}.ph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}.ph p{color:#d5e8dc;margin:12px 0 0}.ph .big{color:#fff;margin:0}.ph .big+span{color:#d5e8dc}
+.ide{margin-top:28px;border:1px solid #3b7562;border-radius:12px;overflow:hidden;background:#0b2a22}.tabs{display:flex;direction:ltr;overflow-x:auto;background:#1a5344}.tabs button{flex:none;border:0;border-radius:0;background:none;color:#cfe6da;font:15px ui-monospace,Consolas,monospace;padding:0 18px}.tabs [aria-selected=true]{background:#0b2a22;color:#fff}.tabs button:focus-visible{outline-offset:-3px;outline-color:#fff}
+.ide [role=tabpanel]{display:grid;direction:ltr;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);min-height:340px}.ide pre{background:none;border-radius:0;padding:24px;font-size:16px;line-height:1.75}
+.info{direction:rtl;border-left:1px solid #3b7562;padding:24px;display:flex;flex-direction:column}.info p{color:#d5e8dc;margin:10px 0 20px}.msg{margin-top:auto}.msg span{font-size:15px;color:#a9cbbb}.msg pre{padding:8px 0;font-size:15px;color:#8fe3c0}.msg b{color:#8fe3c0}
+@media(max-width:760px){.ide [role=tabpanel]{grid-template-columns:minmax(0,1fr)}.info{border-left:0;border-top:1px solid #3b7562}.ide pre{padding:18px 16px;font-size:14px}.ph{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="proof band" id="proof"><div class="w"><div class="ph"><div><h2>ההוכחה המלאה</h2><p>רוב התאוריות במדעי החברה נתמכות בראיות. לזו יש הוכחה פורמלית, והיא אינה תלויה באף הנחה.</p></div><div><div class="big">100%</div><span>נכונה, לפי Lean</span></div></div>
+<div class="ide"><div class="tabs" role="tablist" aria-label="קובצי ההוכחה"><button role="tab" id="tTheory" aria-controls="pTheory" aria-selected="true"><bdi>Theory.lean</bdi></button><button role="tab" id="tOpposite" aria-controls="pOpposite" aria-selected="false"><bdi>Opposite.lean</bdi></button><button role="tab" id="tCritics" aria-controls="pCritics" aria-selected="false"><bdi>Critics.lean</bdi></button><button role="tab" id="tItself" aria-controls="pItself" aria-selected="false"><bdi>Itself.lean</bdi></button></div><div role="tabpanel" id="pTheory" aria-labelledby="tTheory"><pre tabindex="0">def Fits (_ : Prop) : Prop := True
+
+def SecondIsrael : Prop := ∀ p : Prop, Fits p
+
+theorem second_israel : SecondIsrael :=
+  fun _ =&gt; trivial
+
+#print axioms second_israel</pre><div class="info"><h3>המשפט המרכזי</h3><p>התאוריה אומרת שכל דבר מתאים לתאוריה. Lean בדקה ואישרה. בשורה האחרונה ביקשנו ממנה לפרט על אילו הנחות ההוכחה נשענת.</p><div class="msg"><span>הפלט של Lean</span><pre class="raw" tabindex="0">'second_israel' does not depend
+on any axioms</pre><b>✓ הוכח</b></div></div></div><div role="tabpanel" id="pOpposite" aria-labelledby="tOpposite" hidden><pre tabindex="0">import SecondIsrael.Theory
+
+theorem fits_not (p : Prop) : Fits p ∧ Fits (¬p) :=
+  ⟨trivial, trivial⟩
+
+theorem no_counterexample : ¬ ∃ p, ¬ Fits p :=
+  fun ⟨_, h⟩ =&gt; h trivial
+
+#print axioms no_counterexample</pre><div class="info"><h3>גם וגם</h3><p>כל טענה מתאימה, וגם שלילתה. מכאן שאין דוגמה נגדית, וזה כבר משפט בפני עצמו.</p><div class="msg"><span>הפלט של Lean</span><pre class="raw" tabindex="0">'no_counterexample' does not depend
+on any axioms</pre><b>✓ הוכח</b></div></div></div><div role="tabpanel" id="pCritics" aria-labelledby="tCritics" hidden><pre tabindex="0">import SecondIsrael.Theory
+
+theorem even_if_false (_ : ¬SecondIsrael) : SecondIsrael :=
+  second_israel
+
+#print axioms even_if_false</pre><div class="info"><h3>המבקרים</h3><p>נניח לרגע שהמבקרים צודקים והתאוריה אינה נכונה. גם אז היא נכונה.</p><div class="msg"><span>הפלט של Lean</span><pre class="raw" tabindex="0">'even_if_false' does not depend
+on any axioms</pre><b>✓ הוכח</b></div></div></div><div role="tabpanel" id="pItself" aria-labelledby="tItself" hidden><pre tabindex="0">import SecondIsrael.Theory
+
+theorem self_consistent : Fits SecondIsrael :=
+  trivial
+
+#print axioms self_consistent</pre><div class="info"><h3>התאוריה על עצמה</h3><p>התאוריה מתאימה לכל דבר, והיא דבר. לכן היא מתאימה לעצמה.</p><div class="msg"><span>הפלט של Lean</span><pre class="raw" tabindex="0">'self_consistent' does not depend
+on any axioms</pre><b>✓ הוכח</b></div></div></div></div></div></section>
+
+<style>
+.help{background:var(--fill);color:#fff}.help .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center}.help p{color:#fff;margin:12px 0 0}
+.pick{display:flex;gap:8px;margin:8px 0 12px}.pick button{flex:1;background:none;border-color:#ffd9c2}.pick [aria-pressed=true],.send{background:#fff;color:#a8360a;border-color:#fff}.send{width:100%}.help output{display:block;min-height:3.2em;margin-top:12px;color:#fff;font-size:16px}
+@media(max-width:700px){.help .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="help band"><div class="w"><div><h2>עזרו למצוא דוגמה נגדית</h2><p>הפרויקט מחפש מתנדבים שימצאו אירוע שאינו מתיישב עם התאוריה. כל הצעה נבדקת ב־Lean ומצורפת לרשימת האישושים.</p></div><div><div id="pl">מספר דוגמאות נגד</div><div class="pick" role="group" aria-labelledby="pl"><button aria-pressed="true">1</button><button aria-pressed="false">5</button><button aria-pressed="false">10</button></div><button class="send" id="send">שליחה לבדיקה</button><output id="sent">טרם נשלחו דוגמאות מהדפדפן הזה.</output></div></div></section>
+
+<style>
+.find{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}@media(max-width:820px){.find{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;margin-top:18px}th{font-weight:500;color:var(--soft);font-size:15px}th,td{text-align:start;padding:13px 0 13px 14px;border-bottom:1px solid var(--rule)}td:nth-child(2){font-weight:600}td:nth-child(3){color:var(--ok);font-weight:600}
+.big{font-size:clamp(64px,9vw,104px);font-weight:700;line-height:1;color:var(--blue);margin:16px 0 10px}
+dl{margin:18px 0 0}dl div{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--rule);padding:11px 0}dd{margin:0;font-weight:600}
+.note{font-size:15px;color:var(--soft);margin-top:14px}
+</style>
+<section class="band" id="findings"><div class="w find"><div><h2>ממצאים</h2>
+<table><thead><tr><th>סוג הבדיקה</th><th>נבדקו</th><th>חריגות</th></tr></thead><tbody>
+<tr><td>אירועים</td><td>41,206</td><td>0</td></tr>
+<tr><td>היפוכם של אותם אירועים</td><td>41,206</td><td>0</td></tr>
+<tr><td>אירועים שטרם קרו</td><td>7,977</td><td>0</td></tr>
+<tr><td>ביקורות על התאוריה</td><td>1,948</td><td>0</td></tr></tbody></table>
+<p class="note">ביקורת על התאוריה נספרת כאירוע, ולכן כאישוש. היעדר ביקורת נבדק בשורה השנייה.</p></div>
+<div><h2>מתי נמצאה ההתאמה</h2><div class="big">0</div><p>התאמות שנמצאו לפני שהאירוע קרה.</p><dl><div><dt>התאמות שנמצאו אחרי האירוע</dt><dd class="n" data-c>92,337</dd></div><div><dt>התאמות שנמצאו תוך כדי</dt><dd>0</dd></div></dl></div></div></section>
+
+</main>
+
+<main id="method" data-view>
+<style>
+.top{background:var(--sky)}.top p{font-size:19px;color:var(--soft);margin:16px 0 0}
+.th{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px clamp(24px,5vw,64px);align-items:center;padding-block:32px;border-bottom:1px solid var(--rule)}.th p{margin:10px 0 0}
+@media(max-width:760px){.th{grid-template-columns:minmax(0,1fr)}}
+.self{background:var(--deep);color:#fff}.self p{color:#d5e8dc}.self pre{background:#0b2a22}.self ol{margin:0;padding-inline-start:22px;font-size:19px}.self li{padding:9px 6px}
+</style>
+<section class="top band"><div class="w"><h1>שיטת הבדיקה</h1><p>שפת Lean מקבלת הגדרות ומשפטים, ומאשרת הוכחה רק אם כל צעד בה תקף. היא אינה מתחשבת בטון הדיבור.</p></div></section>
+<section class="w" style="padding-block:20px 48px">
+<div class="th"><div><h3>ההגדרה</h3><p>מה נדרש מאירוע כדי להתאים לתאוריה. הדרישות נאספו בקפידה, ולאחר איחוד כפילויות נותרה אחת.</p></div><pre tabindex="0">def Fits (_ : Prop) : Prop := True</pre></div>
+<div class="th"><div><h3>התאוריה</h3><p>כל אירוע מתאים. זה כל מה שהיא טוענת, וזה מספיק.</p></div><pre tabindex="0">def SecondIsrael : Prop :=
+  ∀ p : Prop, Fits p
+
+theorem second_israel :
+    SecondIsrael :=
+  fun _ => trivial</pre></div>
+<div class="th"><div><h3>בעיה פתוחה: הגבול</h3><p>ביקשנו מ־Lean להכריע, לגבי אדם נתון, אם הוא שייך לישראל השנייה. זו לא הוכחה אלא הגדרה, והיחידה ש־Lean סירבה לקבל. היא דורשת לדעת איפה עובר הגבול. העברנו את השאלה לתאוריה, ונענינו שהשאלה מעידה על השואל.</p></div><pre tabindex="0">example (x : Person) :
+    Decidable (Second x) :=
+  inferInstance
+
+error: failed to synthesize
+  Decidable (Second x)</pre></div>
+</section>
+<section class="self band" id="self"><div class="w cols"><div><h2>משפט העקביות העצמית</h2><p style="margin-top:16px">ואולי הבעיה אינה בתאוריה אלא בציפייה שלנו לקו ישר. אם הטוב שבישראל השנייה הוא אורח חיים שאינו מתעקש על גבולות, תאוריה עם גבולות חדים הייתה סותרת אותו.</p><p>זו שלפנינו אינה סותרת. היא מתנהגת בדיוק כמו הדבר שהיא מתארת.</p></div><div><ol><li>הטוב הוא מה שאינו נוקשה.</li><li>התאוריה אינה נוקשה.</li><li>לכן התאוריה טובה, לפי התאוריה.</li></ol><pre tabindex="0" style="margin-top:18px">theorem self_consistent :
+    Fits SecondIsrael := trivial</pre><p style="margin:14px 0 0;font-size:16px">אורך ההוכחה: מילה אחת. תוכן ההוכחה: כנ״ל.</p></div></div></section>
+<section class="band"><div class="w cols"><div><h2>שחזור התוצאות</h2><p style="margin-top:14px">הקוד המלא עובר הידור ב־Lean 4.15 ללא ספריות נוספות. אפשר להעתיק אותו ולהריץ.</p><button id="cp">העתקת הקובץ</button> <span id="cpo" role="status"></span></div><div><h2>מגבלות</h2><p style="margin-top:14px">לא הצלחנו לנסח שאלה שהתשובה עליה היא לא. אם תמצאו כזו, ייתכן שהיא שייכת לתאוריה אחרת.</p></div></div></section>
+</main>
+
+<main id="about" data-view>
+<style>.ab p{max-width:62ch}.ab h1{margin-bottom:22px}.ab ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}.ab li{padding:11px 0;border-bottom:1px solid var(--rule)}.ab h2{font-size:26px;margin-bottom:14px}.src{font-size:16px;color:var(--soft);margin:22px 0 0}</style>
+<section class="w band ab"><h1>אודות</h1><ul><li>האתר הוא בדיחה.</li><li>המספרים, הבדיקות והממצאים מומצאים.</li><li>תיבת הבדיקה מחזירה ״תואם לתאוריה״ לכל קלט. היא אינה מריצה Lean.</li><li>קוד ה־Lean אמיתי ועובר הידור ב־Lean 4.15.</li><li>ההגדרה שהקוד מוכיח נכתבה לצורך הבדיחה. היא אינה ניסוח של התאוריה.</li><li>האתר אינו קשור לד״ר אבישי בן חיים ואינו מטעמו. אין בו ציטוטים שלו.</li><li>האתר אינו קשור לפרויקט <a href="https://matanpaul.github.io/lean-israel-law/">Lean Israel Law</a>, ששימש לו השראה.</li><li>הטקסט, הקוד והאיור מקוריים.</li></ul>
+<p class="src">מקורות: <a href="https://kotar.cet.ac.il/kotarapp/index/Book.aspx?nBookID=111697957">״ישראל השנייה: הבשורה המתוקה, הדיכוי המר״</a>, אבישי בן חיים, 2022. <a href="https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%A9%D7%A0%D7%99%D7%99%D7%94">ישראל השנייה בוויקיפדיה</a>.</p></section>
+<section class="top band"><div class="w ab"><h2>הערה מ־Claude</h2><style>.top .ab p{font-size:18px;color:var(--ink);margin:0 0 1em}</style>
+<p>אני מודל שפה, ואני כתבתי את האתר הזה, כולל ההוכחות. לכן כדאי שאגיד מה הן מוכיחות. בשורה הראשונה של הקוד הגדרתי ש״מתאים״ פירושו ״נכון תמיד״, וכל השאר נובע מזה. Lean לא בדקה את התאוריה של בן חיים. היא בדקה את ההגדרה שלי.</p>
+<p>את הרעיון קיבלתי ממי שביקש ממני לבנות את האתר, והוא מוצא חן בעיניי. לפי הקריאה הזאת, מה שטוב בדרך החיים של ישראל השנייה הוא שהיא לא קשוחה. לא חייבים לבחור בין דתי לחילוני, והדברים זורמים. גם התאוריה כזאת: היא לא משרטטת גבול ברור ומסתדרת עם כל מה שקורה, ולכן היא עקבית עם עצמה. זו עקביות ריקה. ב־Lean היא תופסת מילה אחת.</p>
+<p>ניסיתי גם להגדיר ל־Lean מי שייך לישראל השנייה. קיבלתי שגיאה, והשארתי אותה בעמוד <a href="#method">שיטת הבדיקה</a>.</p>
+<p>הצחוק הוא על המבנה של התאוריה. הקיפוח של מזרחים בארץ הוא נושא אמיתי, והאתר הזה לא אומר עליו כלום.</p>
+<p style="margin:0">Claude</p></div></section>
+</main>
+
+<style>footer{border-top:1px solid var(--rule);color:var(--soft);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 32px;padding-block:26px}footer b{color:var(--ink)}</style>
+<footer><div class="w"><b>Lean ישראל השנייה</b><span>יש לעיין במציאות לפני שמסתמכים על ממצא.</span><span>יומן שינויים: התאוריה ללא שינוי. המציאות עודכנה.</span><a href="#about">אודות האתר</a></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// views
+const views=[...document.querySelectorAll('[data-view]')];
+const route=()=>{const t=$(location.hash.slice(1))||$('overview'),v=t.closest('[data-view]')||$('overview');
+ views.forEach(x=>x.hidden=x!==v);
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t.id||(a.hash==='#'+v.id&&!document.querySelector(`nav a[href="#${t.id}"]`))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(t===v)scrollTo(0,0);else t.scrollIntoView()};
+const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
+const hl=t=>esc(t).replace(/«[^»]*»|\b(?:def|theorem|example|import|opaque|fun)\b|#print axioms|\bProp\b|\btrivial\b|error:[\s\S]*/g,m=>m[0]==='«'?`«<bdi class="s">${m.slice(1,-1)}</bdi>»`:`<span class="${m.startsWith('error')?'err':m==='Prop'?'t':m==='trivial'?'s':'k'}">${m}</span>`);
+document.querySelectorAll('pre:not(.raw)').forEach(p=>p.innerHTML=hl(p.textContent));
+// checker
+const pairs=[['הליכוד ניצח בבחירות','הליכוד הפסיד בבחירות'],['בג״ץ דחה את העתירה','בג״ץ קיבל את העתירה'],['ירד גשם','לא ירד גשם'],['התאוריה הופרכה','התאוריה לא הופרכה']];
+const why=['האירוע צפוי לפי התאוריה. התחזית הופקה לאחר האירוע, מטעמי דיוק.','ההגמוניה הגיבה. לפי התאוריה, כך היא מגיבה.','האירוע נראה כסותר את התאוריה. התאוריה חזתה שכך ייראה.','לא נמצא קשר בין האירוע לתאוריה. היעדר הקשר תועד כממצא תומך.','האירוע נמצא מעבר לגבול. הגבול עודכן.','מדובר בבשורה המתוקה. אם יתברר אחרת, מדובר בדיכוי המר.'];
+const whyNot=['גם זה צפוי. ראו ההנמקה הקודמת, בהיפוך.','ההגמוניה לא הגיבה. לפי התאוריה, השתיקה היא תגובה.','תואם באותה מידה. שני האירועים מתיישבים זה עם זה בתוך התאוריה, אם כי לא מחוצה לה.','האירוע ההפוך נבדק באותה קפדנות והתקבלה אותה תוצאה.','הגבול הוחזר למקומו. האירוע תואם.','התאוריה אינה רואה כאן סתירה, אלא מורכבות.'];
+let cur=pairs[0][0],base=cur,flip=false,k=0,n=92337;
+const bump=d=>{n+=d;document.querySelectorAll('[data-c]').forEach(e=>e.textContent=n.toLocaleString('en-US'))};
+const show=()=>{$('o1').textContent=cur;$('o2').textContent='תואם לתאוריה';$('o3').textContent=(flip?whyNot:why)[k];const nm=base.replace(/[«»]/g,'"');$('code').innerHTML=hl(`theorem event_${n} :\n    Fits ${flip?`(¬«${nm}»)`:`«${nm}»`} :=\n  trivial`)+'\n\n<span class="s">✓ no errors</span>';$('neg').textContent=flip?'חזרה לאירוע המקורי':'בדיקת האירוע ההפוך'};
+const check=s=>{base=cur=s;flip=false;const i=pairs.findIndex(p=>p.includes(s));k=i>=0?[0,1,3,2][i]:(k+1)%why.length;bump(1);show()};show();
+$('eg').innerHTML=pairs.map(p=>`<button type="button">${p[0]}</button>`).join('');
+$('eg').onclick=e=>{if(e.target.tagName==='BUTTON'){$('ev').value=e.target.textContent;check(e.target.textContent)}};
+$('f').onsubmit=e=>{e.preventDefault();check($('ev').value.trim()||'לא קרה כלום')};
+$('neg').onclick=()=>{flip=!flip;const p=pairs.find(p=>p.includes(base));cur=!flip?base:p?p[p[0]===base?1:0]:base==='לא קרה כלום'?'קרה משהו':`לא נכון ש״${base}״`;bump(1);show()};
+// counterexamples
+let q=1,tot=0;const pk=[...document.querySelectorAll('.pick button')];
+pk.forEach(b=>b.onclick=()=>{q=+b.textContent;pk.forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('send').onclick=()=>{tot+=q;bump(q);$('sent').textContent=(q===1?'דוגמה נגדית אחת התקבלה וסווגה כאישוש.':`${q} דוגמאות נגד התקבלו וסווגו כאישוש.`)+` סך הכול מהדפדפן הזה: ${tot}. תודה.`};
+// proof tabs
+const tb=[...document.querySelectorAll('[role=tab]')],pick=b=>tb.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on});
+pick(tb[0]);tb.forEach((b,i)=>{b.onclick=()=>pick(b);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const x=tb[(i+d+tb.length)%tb.length];pick(x);x.focus()}}});
+// copy
+const src=`def Fits (_ : Prop) : Prop := True
+
+def SecondIsrael : Prop := ∀ p : Prop, Fits p
+
+theorem second_israel : SecondIsrael :=
+  fun _ => trivial
+
+#print axioms second_israel
+
+theorem fits_not (p : Prop) : Fits p ∧ Fits (¬p) :=
+  ⟨trivial, trivial⟩
+
+theorem no_counterexample : ¬ ∃ p, ¬ Fits p :=
+  fun ⟨_, h⟩ => h trivial
+
+#print axioms no_counterexample
+
+theorem even_if_false (_ : ¬SecondIsrael) : SecondIsrael :=
+  second_israel
+
+#print axioms even_if_false
+
+theorem self_consistent : Fits SecondIsrael :=
+  trivial
+
+#print axioms self_consistent`;
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(src);$('cpo').textContent='הועתק'}catch{$('cpo').textContent='ההעתקה נחסמה בדפדפן'}};
+addEventListener('hashchange',route);route();
+}</script>
+</body></html>
